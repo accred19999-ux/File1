@@ -10,6 +10,7 @@
   "favicon": "/favicon.svg",
   "navigation": {
     "pages": [
+      "game",
       {
         "group": "Getting Started",
         "pages": [
